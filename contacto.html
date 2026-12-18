@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta con Caza y Naturaleza para conocer nuestras actividades y colaborar en el cuidado del entorno.">
+  <meta name="theme-color" content="#183c2b">
+  <title>Contacto | Caza y Naturaleza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabecera y menú compartido -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Caza y Naturaleza, inicio">
+        <span class="brand-mark" aria-hidden="true">C<span>&</span>N</span>
+        <span class="brand-name">Caza <span>y</span> Naturaleza</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a class="active" aria-current="page" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Introducción a la página de contacto -->
+    <section class="contact-hero">
+      <div class="container contact-hero-grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> Estamos para escucharte</p>
+          <h1>¿Hablamos de<br><em>naturaleza?</em></h1>
+        </div>
+        <p class="contact-intro">Si quieres conocer nuestras actividades, proponer una colaboración o compartir una idea, escríbenos.</p>
+      </div>
+    </section>
+
+    <!-- Datos de contacto y formulario -->
+    <section class="section-space">
+      <div class="container contact-grid">
+        <aside class="contact-details">
+          <div class="contact-detail">
+            <span class="detail-label">Correo electrónico</span>
+            <a href="mailto:joselorente296@gmail.com">joselorente296@gmail.com</a>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">Dónde estamos</span>
+            <p>Granada, Andalucía<br>España</p>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">Nuestro compromiso</span>
+            <p>Un campo cuidado, una fauna respetada y una comunidad que aprende unida.</p>
+          </div>
+          <figure class="contact-photo">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Bosque verde bañado por la luz">
+            <figcaption>Nos vemos en el campo</figcaption>
+          </figure>
+        </aside>
+
+        <form class="contact-form" action="mailto:joselorente296@gmail.com" method="post" enctype="text/plain">
+          <p class="form-intro">Cuéntanos un poco más y nos pondremos en contacto contigo.</p>
+          <div class="form-row">
+            <label for="nombre">Nombre completo
+              <input id="nombre" name="Nombre" type="text" autocomplete="name" placeholder="Tu nombre" required>
+            </label>
+            <label for="email">Correo electrónico
+              <input id="email" name="Correo" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+            </label>
+          </div>
+          <label for="asunto">Asunto
+            <input id="asunto" name="Asunto" type="text" placeholder="¿Sobre qué quieres hablar?" required>
+          </label>
+          <label for="mensaje">Mensaje
+            <textarea id="mensaje" name="Mensaje" rows="6" placeholder="Escribe aquí tu mensaje..." required></textarea>
+          </label>
+          <p class="form-note">Al enviar, se abrirá tu aplicación de correo para que puedas revisar el mensaje.</p>
+          <button class="button button-dark" type="submit">Preparar mensaje <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página compartido -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">C<span>&</span>N</span><span class="brand-name">Caza <span>y</span> Naturaleza</span></a>
+      <p>Asociación cinegética y conservación ambiental</p>
+      <a class="footer-email" href="mailto:joselorente296@gmail.com">joselorente296@gmail.com</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Caza y Naturaleza · Proyecto escolar</span><nav aria-label="Enlaces del pie"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></nav></div>
+  </footer>
+</body>
+</html>
